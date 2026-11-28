@@ -43,16 +43,21 @@
         .hero-subtitle{font-size:1.2rem;font-weight:300;color:#4a4a4a;max-width:500px;margin-top:0.5rem}
         .work-intro{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:2rem;border-bottom:1px solid #e0ddd8;margin-bottom:3rem;flex-wrap:wrap;gap:1.5rem}
         .authorial-ticker{
-    padding:1.2rem 0 .8rem;
-    margin-top:2rem;
+    padding:1.2rem 0;
+    margin:0;
     overflow:hidden;
     white-space:nowrap;
+    border:none;
 }
 
 .authorial-ticker-track{
     display:flex;
     width:max-content;
     animation:authorial-marquee 28s linear infinite;
+}
+        .authorial-ticker-group{
+    display:flex;
+    flex:0 0 auto;
 }
 
 .authorial-ticker span{
@@ -69,7 +74,9 @@
 
 .authorial-ticker:hover .authorial-ticker-track{
     animation-play-state:paused;
-}   .project{padding:3rem 0;border-bottom:1px solid #e8e5e0}
+}
+
+.project{padding:3rem 0;border-bottom:1px solid #e8e5e0}
         .project:last-of-type{border-bottom:none}
         .project-header{margin-bottom:1.5rem}
         .project-category{font-size:.7rem;text-transform:uppercase;letter-spacing:.2em;color:#6b6b6b;font-weight:400;margin-bottom:0.25rem}
@@ -294,16 +301,20 @@
             <!-- AUTHORIAL PROJECTS -->
 <div class="authorial-ticker">
     <div class="authorial-ticker-track">
-        <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
-        <span data-i18n="authorial-ticker" aria-hidden="true">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
-    </div>
+        <div class="authorial-ticker-group">
+            <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+            <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+            <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+            <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+        </div>
+        <div class="authorial-ticker-group" aria-hidden="true">
+    <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+    <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+    <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+    <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
 </div>
-
-<section class="work-intro authorial-intro fade-up">
-    <span class="section-label" data-i18n="independent-label">Авторские и экспериментальные проекты</span>
-    <p class="section-description" data-i18n="independent-desc">Исследовательские арт-проекты на стыке визуального сторителлинга, редакционного дизайна и генеративных технологий.</p>
-</section>
-
+          </div>
+    </div>
             <section class="project project-ai fade-up">
                 <div class="project-header">
                     <div class="project-category" data-i18n="ai-cat">Арт-дирекшн, иллюстрация и визуальный сторителлинг</div>
