@@ -42,7 +42,34 @@
         .hero-label{font-size:.75rem;font-weight:400;text-transform:uppercase;letter-spacing:.2em;color:#6b6b6b;margin-bottom:1.5rem}
         .hero-subtitle{font-size:1.2rem;font-weight:300;color:#4a4a4a;max-width:500px;margin-top:0.5rem}
         .work-intro{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:2rem;border-bottom:1px solid #e0ddd8;margin-bottom:3rem;flex-wrap:wrap;gap:1.5rem}
-        .project{padding:3rem 0;border-bottom:1px solid #e8e5e0}
+        .authorial-ticker{
+    padding:1.2rem 0 .8rem;
+    margin-top:2rem;
+    overflow:hidden;
+    white-space:nowrap;
+}
+
+.authorial-ticker-track{
+    display:flex;
+    width:max-content;
+    animation:authorial-marquee 28s linear infinite;
+}
+
+.authorial-ticker span{
+    display:block;
+    flex:0 0 auto;
+    padding-right:3rem;
+    font-size:.65rem;
+    font-weight:400;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:#77716b;
+    white-space:nowrap;
+}
+
+.authorial-ticker:hover .authorial-ticker-track{
+    animation-play-state:paused;
+}   .project{padding:3rem 0;border-bottom:1px solid #e8e5e0}
         .project:last-of-type{border-bottom:none}
         .project-header{margin-bottom:1.5rem}
         .project-category{font-size:.7rem;text-transform:uppercase;letter-spacing:.2em;color:#6b6b6b;font-weight:400;margin-bottom:0.25rem}
@@ -81,6 +108,10 @@
 }
         .ticker-track span:hover{opacity:.4}
         @keyframes tickerScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+        @keyframes authorial-marquee{
+    from{transform:translateX(0)}
+    to{transform:translateX(-50%)}
+}
         .expertise-ticker:hover .ticker-track{animation-play-state:paused}
         .approach{display:grid;grid-template-columns:1fr 1fr;gap:4rem;padding:4rem 0;border-top:1px solid #e0ddd8;border-bottom:1px solid #e0ddd8;margin:3rem 0}
         .approach-left h2{font-size:clamp(2.5rem,5vw,4rem);line-height:1.05}
@@ -261,10 +292,17 @@
             </section>
 
             <!-- AUTHORIAL PROJECTS -->
-            <section class="work-intro fade-up">
-                <span class="section-label" data-i18n="independent-label">Авторские и экспериментальные проекты</span>
-                <p class="section-description" data-i18n="independent-desc">Исследовательские арт-проекты на стыке визуального сторителлинга, редакционного дизайна и генеративных технологий.</p>
-            </section>
+<div class="authorial-ticker">
+    <div class="authorial-ticker-track">
+        <span data-i18n="authorial-ticker">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+        <span data-i18n="authorial-ticker" aria-hidden="true">АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·</span>
+    </div>
+</div>
+
+<section class="work-intro authorial-intro fade-up">
+    <span class="section-label" data-i18n="independent-label">Авторские и экспериментальные проекты</span>
+    <p class="section-description" data-i18n="independent-desc">Исследовательские арт-проекты на стыке визуального сторителлинга, редакционного дизайна и генеративных технологий.</p>
+</section>
 
             <section class="project project-ai fade-up">
                 <div class="project-header">
@@ -275,7 +313,7 @@
                 <div class="project-image-wrap">
                     <img src="images/archetypes-ai.jpg" alt="The Archetypes of AI — An Original Tarot Deck" loading="lazy">
                 </div>
-                <a href="https://www.behance.net/gallery/258683335/The-Archetypes-of-AI-A-Human-Machine-Tarot-Deck" target="_blank" class="project-link" data-i18n="ai-link">Смотреть проект на Behance →</a>
+                <a href="https://www.behance.net/gallery/258683335/The-Archetypes-of-AI-A-Human-Machine-Tarot-Deck" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view-case">Смотреть кейс →</a>
             </section>
 
             <section class="expertise-ticker fade-up delay-4">
@@ -447,11 +485,12 @@
                     'glass-title': 'Премиальная стеклянная посуда',
                     'glass-desc': 'Подход к визуальному сторителлингу, направленный на повышение восприятия продукта через атмосферу, композицию и редакционную подачу.',
                     'independent-label': 'Авторские и экспериментальные проекты',
+                    'authorial-ticker': 'АВТОРСКИЕ ПРОЕКТЫ · AUTHORIAL PROJECTS ·',
                     'independent-desc': 'Исследовательские арт-проекты на стыке визуального сторителлинга, редакционного дизайна и генеративных технологий.',
                     'ai-cat': 'Арт-дирекшн, иллюстрация и визуальный сторителлинг',
                     'ai-title': 'The Archetypes of AI — Авторская колода Таро',
                     'ai-desc': 'Исследование характеров и архетипов искусственного интеллекта в формате авторской колоды из 25 карт. 24 AI-модели самостоятельно выбрали свои арканы и раскрыли собственные образы. Два рыжих хранителя стали связующими героями единой визуальной истории.',
-                    'ai-link': 'Смотреть проект на Behance →',
+                    'ai-link': 'Смотреть кейс →',
                     'approach-label': 'Подход',
                     'approach-title': 'Стратегия.<br>Восприятие.<br>Дизайн.',
                     'approach-p1': 'В основе работы — стратегия, понимание аудитории и визуальный дизайн.',
@@ -518,11 +557,12 @@
                     'glass-title': 'Premium Glassware',
                     'glass-desc': 'A visual storytelling approach focused on elevating product perception through atmosphere, composition and editorial presentation.',
                     'independent-label': 'Independent & Experimental Projects',
+                    'authorial-ticker': 'AUTHORIAL PROJECTS ·',
                     'independent-desc': 'Self-initiated art and design explorations at the intersection of visual storytelling, editorial design, and generative technologies.',
                     'ai-cat': 'Art Direction, Illustration & Visual Storytelling',
                     'ai-title': 'The Archetypes of AI — An Original Tarot Deck',
                     'ai-desc': 'An exploration of AI identities and archetypes through an original 25-card Tarot deck. 24 AI models independently chose their own Arcana and revealed their unique personas. Two red guardians became the recurring figures connecting the visual narrative.',
-                    'ai-link': 'View project on Behance →',
+                    'ai-link': 'View case study →',
                     'approach-label': 'Approach',
                     'approach-title': 'Strategy.<br>Perception.<br>Design.',
                     'approach-p1': 'Strategy, customer psychology and visual design — a unified foundation.',
