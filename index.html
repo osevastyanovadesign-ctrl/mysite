@@ -94,6 +94,12 @@
         .project-ai .project-image-wrap{aspect-ratio:3/2}
         .project-link{color:#1a1a1a;text-decoration:none;font-size:.85rem;font-weight:400;letter-spacing:.05em;border-bottom:1px solid #1a1a1a;padding-bottom:.2rem;transition:opacity .2s ease;display:inline-block}
         .project-link:hover{opacity:.6}
+        .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem 2rem;
+    align-items: center;
+}
         .project-bristol{padding-top:6rem;padding-bottom:4rem}
         .project-bristol .project-header h2{font-size:clamp(3rem,6vw,5rem);line-height:1.05;opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
         .project-bristol.visible .project-header h2{opacity:1;transform:translateY(0)}
@@ -327,7 +333,11 @@
                 <div class="project-image-wrap">
                     <img src="images/archetypes-ai.jpg" alt="The Archetypes of AI — An Original Tarot Deck" loading="lazy">
                 </div>
-                <a href="https://www.behance.net/gallery/258683335/The-Archetypes-of-AI-A-Human-Machine-Tarot-Deck" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view-case">Смотреть кейс →</a>
+                <div class="project-links">
+    <a href="https://www.behance.net/gallery/258683335/The-Archetypes-of-AI-A-Human-Machine-Tarot-Deck" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view-case">Смотреть кейс →</a>
+
+    <a href="https://boosty.to/olgadesign/posts/55a43770-ea52-4ee8-ae56-50a38f00c762" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="ai-boosty-link">Предзаказ и поддержка колоды на Boosty →</a>
+</div>
             </section>
 
             <section class="expertise-ticker fade-up delay-4">
@@ -546,6 +556,7 @@
                     'footer-approach': 'Подход',
                     'footer-contact': 'Контакты',
                     'view-case': 'Смотреть кейс →',
+                    'ai-boosty-link': 'Предзаказ и поддержка колоды на Boosty →',
                     'ticker': ['Бренд', 'Продукт', 'Визуальные системы', 'Коммерческий дизайн'],
                     'thankyou-title': 'Спасибо!',
                     'thankyou-desc': 'Ваш запрос получен. Я свяжусь с вами в течение 24 часов.',
@@ -618,6 +629,7 @@
                     'footer-approach': 'Approach',
                     'footer-contact': 'Contact',
                     'view-case': 'View Case →',
+                    'ai-boosty-link': 'Deck Pre-Order & Support on Boosty →',
                     'ticker': ['Brand', 'Product', 'Visual Systems', 'Commercial Design'],
                     'thankyou-title': 'Thank you!',
                     'thankyou-desc': 'Your request has been received. I will get back to you within 24 hours.',
